@@ -1,0 +1,10 @@
+{
+  "name": "xrpl-agent",
+  "version": "1.0.0",
+  "description": "XLS-65 (Single-Asset Vault) and XLS-66 (Lending Protocol) test suite and security audit for XRPL devnet",
+  "type": "module",
+  "scripts": {},
+  "dependencies": {
+    "xrpl": "^4.0.0"
+  }
+}
